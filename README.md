@@ -1,0 +1,50 @@
+# CHANGE-ME
+
+TODO(owner): What this solves, in one plain sentence.
+
+TODO(owner): Add a real screenshot, short terminal output or live demo link here.
+
+## Quick start
+
+TODO(owner): Minimal install and run example (3 commands or fewer).
+
+```bash
+# Replace with a real command and expected output.
+```
+
+## For whom
+
+TODO(owner): Who uses this and when it is the right fit.
+
+## How it works
+
+`docs/how-it-works.md` explains the main flow from start to finish, each part with its path, where to start reading the code and how to check that it works.
+
+## Layout
+
+- `electronics/`: Schematics and circuit board design.
+- `firmware/`: Code that runs on the device. Own license: MIT in `firmware/LICENSE`.
+- `production/`: Fabrication files generated from a tagged revision.
+- `docs/`: goals, glossary, assumptions, decisions and specs.
+
+## Contributing
+
+Read `CONTRIBUTING.md` before opening a pull request. Report bugs or request features through the GitHub issue forms, and look for issues labeled `good first issue` if you are new to the project. Pull requests follow `.github/pull_request_template.md`. Rules for people and AI tools are in `AGENTS.md`.
+
+## License
+
+CERN-OHL-P-2.0. See LICENSE.
+
+<details>
+<summary>Repository standard (SVN11X/standards@v1, profile: hardware)</summary>
+
+`AGENTS.md` is generated, so do not edit it by hand. To regenerate it or run the check locally:
+
+```bash
+pip install pyyaml
+git clone --depth 1 --branch v1 https://github.com/SVN11X/standards .standards
+python .standards/scripts/standard.py agents .
+python .standards/scripts/standard.py check .
+```
+
+</details>
