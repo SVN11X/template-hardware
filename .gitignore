@@ -1,0 +1,26 @@
+# standard
+.standards/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.cloakbrowser/
+.fast/
+fast/target/
+*.replay.json
+*.safetensors
+*.pth
+*.blend
+*.mp4
+*.mov
+*-backups/
+fp-info-cache
+*.kicad_prl
+_autosave-*
+*.lck
+.pio/
+build/
+*.bak
