@@ -1,48 +1,52 @@
+[Read this page in English](README.en.md)
+
 # CHANGE-ME
 
-TODO(owner): What this solves, in one plain sentence.
+TODO(owner): Qué hace este proyecto, en una frase que entienda alguien que no conoce el tema.
 
-TODO(owner): Add a real screenshot, short terminal output or live demo link here.
+TODO(owner): Una imagen que muestre el resultado o la idea, con texto alternativo.
 
-## Quick start
+## La idea en un minuto
 
-TODO(owner): Minimal install and run example (3 commands or fewer).
+TODO(owner): Una situación real de quien usa este proyecto, el problema que tiene y cómo cambia con él, en tres o cuatro pasos.
+
+## Palabras que vas a encontrar
+
+TODO(owner): Cada término técnico de esta página, explicado en una línea.
+
+## Inicio rápido
+
+TODO(owner): Qué hay que instalar antes, los comandos para copiar y qué aparece cuando funciona.
 
 ```bash
-# Replace with a real command and expected output.
+# TODO(owner): comando real
 ```
 
-## For whom
+## Un paso más: qué pasa por dentro
 
-TODO(owner): Who uses this and when it is the right fit.
+TODO(owner): Las partes principales y cómo se conectan, con una imagen propia y una frase que diga lo mismo.
 
-## How it works
+## Para profundizar
 
-`docs/how-it-works.md` explains the main flow from start to finish, each part with its path, where to start reading the code and how to check that it works.
+- `docs/how-it-works.md` explica el recorrido completo, cada parte con su ruta y cómo comprobar que funciona. Está en inglés.
+- `AGENTS.md` describe las carpetas y las reglas para personas y herramientas de IA. Está en inglés.
 
-## Layout
+## Contribuir
 
-- `electronics/`: Schematics and circuit board design.
-- `firmware/`: Code that runs on the device. Own license: MIT in `firmware/LICENSE`.
-- `production/`: Fabrication files generated from a tagged revision.
-- `docs/`: goals, glossary, assumptions, decisions and specs.
+Cuenta un problema o una idea con los formularios de issues de GitHub. Los cambios siguen `AGENTS.md` y `.github/pull_request_template.md`.
 
-## Contributing
+## Licencia
 
-Read `CONTRIBUTING.md` before opening a pull request. Report bugs or request features through the GitHub issue forms, and look for issues labeled `good first issue` if you are new to the project. Pull requests follow `.github/pull_request_template.md`. Rules for people and AI tools are in `AGENTS.md`.
-
-## License
-
-CERN-OHL-P-2.0. See LICENSE.
+CERN-OHL-P-2.0. Lee LICENSE.
 
 <details>
-<summary>Repository standard (SVN11X/standards@v1, profile: hardware)</summary>
+<summary>Estándar del repositorio (SVN11X/standards@v1.32.1, perfil: hardware)</summary>
 
-`AGENTS.md` is generated, so do not edit it by hand. To regenerate it or run the check locally:
+`AGENTS.md` lo escribe un programa, así que no lo edites a mano. Para volver a crearlo o hacer la revisión en tu equipo:
 
 ```bash
 pip install pyyaml
-git clone --depth 1 --branch v1 https://github.com/SVN11X/standards .standards
+git clone --depth 1 --branch v1.32.1 https://github.com/SVN11X/standards .standards
 python .standards/scripts/standard.py agents .
 python .standards/scripts/standard.py check .
 ```
